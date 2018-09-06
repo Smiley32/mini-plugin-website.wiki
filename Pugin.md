@@ -2,7 +2,7 @@
 
 The framework is based on plugins. There is no *main* code for a website.
 
-A plugin is used if a route handled by the plugin is called (by an other page/route, or directly by the user).
+A plugin is used if a route (see *route* page) handled by the plugin is called (by an other page/route, or directly by the user).
 
 Here a correct architecture of a plugin:
 
