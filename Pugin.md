@@ -90,7 +90,7 @@ Calling a function can be done everywhere: `Plugins::callFunction('users_plugin'
 
 This function allows to call every function in `Export` files by giving the plugin's name. This time, the parameters doesn't need to be in an array (they must not in fact).
 
-## Model
+## Model
 
 The ̀model` folder contains the database classes. The naming is the same as the controller (but with "model" instead).
 
