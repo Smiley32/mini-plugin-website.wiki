@@ -113,7 +113,7 @@ There is no obligation in the names of the functions. The functions are not call
 
 We can get an instance of the model class by doing `Plugins::getModel('users_plugin', 'users');` or if we are in the current controller `$this->getModel();`.
 
-## View
+## View
 
 In this folder, the html files must be named with the **action**, and in a folder with the name of the **controller**. The file doesn't need to exist.
 
