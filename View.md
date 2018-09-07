@@ -1,5 +1,7 @@
 # View
 
+There is often a display for a route. This display is handled by a **View**. A global layout is used if the page is not an ajax one. This global layout is the file `layout.html` next to index file (**TODO: better layout system**). In the layout file, `{{body}}` will be replaced by the content associated with the called route.
+
 To write an html file, a custom syntax must be used.
 
 The correct syntaxes:
@@ -13,6 +15,8 @@ Incorrect:
 `{{aVariable} }`
 
 In fact, there is always 2 symbols surrounding the variables. No spaces are allowed
+
+This is not a true language yet, the replacement are done in an order (it means that a if must not be in an other one, but we can have an if in a foreach).
 
 1. Replace foreach
 2. Replace if
