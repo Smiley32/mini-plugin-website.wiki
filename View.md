@@ -54,6 +54,8 @@ Result:
 ```
 Result: `<something>{{variable}} or anything else</something>` will be displayed only if `$data['dataBoolean'] == true`
 
+It's also possible to do `{?!dataBoolean?} ... {??}` to do the negation.
+
 ## Variables
 
 ```<something>{{variable}} or anything else</something>```
