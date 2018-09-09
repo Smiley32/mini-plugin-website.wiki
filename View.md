@@ -83,9 +83,11 @@ Result:
 
 ## Links
 
-*It's currently not implemented*
-
 It simply replace a route with the correct link. This is way simpler that way to change the server way of naming
+
+`[[link]]` will be replaced by the correct path to `link`. If the website is at the root (directly in `www` / `htdocs` folder), the link will be `/link`, else it will be something like `/path/to_my-website/link`.
+
+It's possible to use `[[/]]` to get the base path (something like `/path/to_my-website/` or just `/`).
 
 ## Routes
 
